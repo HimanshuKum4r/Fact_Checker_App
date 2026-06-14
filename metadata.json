@@ -1,0 +1,6 @@
+{
+  "name": "Truth Layer",
+  "description": "A deployed fact-checking and claim-verification application that analyzes PDF documents to extract, verify, and grade factual claims using real-time search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
