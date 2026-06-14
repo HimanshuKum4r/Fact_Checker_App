@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 1. **Structured Claim Extraction**: Uses schema-validated AI parsing to pull Statistics, Percentages, Dates, Financials, and Technical specifications into an actionable ledger.
 2. **Search Grounding Agent**: Runs targeted Google Search indexes to trace specific assertations against the live web.
@@ -16,7 +16,7 @@
 
 ---
 
-## 🛠️ Architecture
+##  Architecture
 
 Our stack leverages a modern **Full-Stack (React SPA + Express Node) API model**:
 - **Frontend**: Crafted in React with Tailwind CSS, utilizing `pdfjs-dist` for fast client-side text extraction.
@@ -25,7 +25,7 @@ Our stack leverages a modern **Full-Stack (React SPA + Express Node) API model**
 
 ---
 
-## 📋 Folder & Module Map
+##  Folder & Module Map
 
 - `/server.ts` : Lead Express.js controller orchestrating AI endpoints, authority weight formulas, and grounding models.
 - `/src/App.tsx` : Core React dashboard loop managing progress increments and step-views.
@@ -39,7 +39,7 @@ Our stack leverages a modern **Full-Stack (React SPA + Express Node) API model**
 
 ---
 
-## 💻 Setup and Deployment
+##  Setup and Deployment
 
 ### 1. Environment Variable Setup
 Ensure you copy `.env.example` to `.env` and add your secure API Key:
@@ -66,7 +66,7 @@ npm run start
 
 ---
 
-## 🛡️ Evaluation Resilience
+##  Evaluation Resilience
 Our verification engine is designed with extensive prompt guardrails to actively identify **trap assertions**:
 - **Financial figures**: Validated against global databases (IMF, Bloomberg).
 - **Milestone Dates**: Cross-checked with official press releases.
